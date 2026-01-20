@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student - Hazri Lagao</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-page {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .form-container {
+            background: white;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 500px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+        
+        .form-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px 12px 0 0;
+            text-align: center;
+        }
+        
+        .form-header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        .form-body {
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-page">
+        <div class="form-container">
+            <div class="form-header">
+                <h1>➕ Add New Student</h1>
+                <a href="index.html" class="back-link">← Back to Dashboard</a>
+            </div>
+            
+            <div class="form-body">
+                <form id="addStudentForm">
+                    <div class="form-group">
+                        <label>Student ID</label>
+                        <input type="text" id="newStudentId" value="2512XXX" readonly>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>First Name *</label>
+                        <input type="text" id="firstName" placeholder="Enter first name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Last Name *</label>
+                        <input type="text" id="lastName" placeholder="Enter last name" required>
+                    </div>
+                    
+                    <div class="success-msg" id="successMsg" style="margin-bottom: 20px;">
+                        ✅ Student added successfully!
+                    </div>
+                    
+                    <div class="form-buttons">
+                        <a href="index.html" class="cancel-btn" style="display: inline-block; text-align: center; text-decoration: none; padding: 12px 25px;">Cancel</a>
+                        <button type="submit" class="save-btn">Save Student</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

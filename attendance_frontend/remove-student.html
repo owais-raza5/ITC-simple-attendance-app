@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remove Student - Hazri Lagao</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-page {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .form-container {
+            background: white;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 500px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+        
+        .form-header {
+            background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px 12px 0 0;
+            text-align: center;
+        }
+        
+        .form-header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        .form-body {
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-page">
+        <div class="form-container">
+            <div class="form-header">
+                <h1>➖ Remove Student</h1>
+                <a href="index.html" class="back-link">← Back to Dashboard</a>
+            </div>
+            
+            <div class="form-body">
+                <form id="removeStudentForm">
+                    <div class="form-group">
+                        <label>Student ID *</label>
+                        <input type="text" id="removeStudentId" placeholder="Enter student ID" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>First Name (Optional)</label>
+                        <input type="text" id="removeFirstName" placeholder="Enter first name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Last Name (Optional)</label>
+                        <input type="text" id="removeLastName" placeholder="Enter last name">
+                    </div>
+                    
+                    <div class="info-box">
+                        <p>⚠️ <strong>Note:</strong> Student will be removed from attendance sheet only. Data will remain in database.</p>
+                    </div>
+                    
+                    <div class="success-msg" id="removeSuccessMsg" style="margin-bottom: 20px; background: #f44336;">
+                        ✅ Student removed successfully!
+                    </div>
+                    
+                    <div class="form-buttons">
+                        <a href="index.html" class="cancel-btn" style="display: inline-block; text-align: center; text-decoration: none; padding: 12px 25px;">Cancel</a>
+                        <button type="submit" class="remove-btn">Remove Student</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
